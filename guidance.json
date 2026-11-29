@@ -1,0 +1,95 @@
+{
+  "checked": "2026-11-29",
+  "area": {
+    "en": "Rural Bengaluru Urban district (eJanMa)",
+    "kn": "ಬೆಂಗಳೂರು ನಗರ ಜಿಲ್ಲೆಯ ಗ್ರಾಮೀಣ ಪ್ರದೇಶ (ಇ-ಜನ್ಮ)"
+  },
+  "cases": {
+    "copy": {
+      "en": {
+        "label": "Get an additional copy",
+        "office": "Data entry operator at the concerned Nada Kacheri"
+      },
+      "kn": {
+        "label": "ಹೆಚ್ಚುವರಿ ಪ್ರತಿ ಪಡೆಯಬೇಕು",
+        "office": "ಸಂಬಂಧಪಟ್ಟ ನಾಡ ಕಚೇರಿಯ ಡೇಟಾ ಎಂಟ್ರಿ ಆಪರೇಟರ್"
+      }
+    },
+    "correction": {
+      "en": {
+        "label": "Correct a detail on the certificate",
+        "office": "Data entry operator at the concerned Nada Kacheri"
+      },
+      "kn": {
+        "label": "ಪ್ರಮಾಣಪತ್ರದಲ್ಲಿರುವ ವಿವರ ತಿದ್ದಬೇಕು",
+        "office": "ಸಂಬಂಧಪಟ್ಟ ನಾಡ ಕಚೇರಿಯ ಡೇಟಾ ಎಂಟ್ರಿ ಆಪರೇಟರ್"
+      }
+    },
+    "name": {
+      "en": {
+        "label": "Add a missing child’s name",
+        "office": "The relevant registrar or sub-registrar, such as the village accountant or medical officer"
+      },
+      "kn": {
+        "label": "ನಮೂದಾಗದ ಮಗುವಿನ ಹೆಸರು ಸೇರಿಸಬೇಕು",
+        "office": "ಸಂಬಂಧಪಟ್ಟ ನೋಂದಣಾಧಿಕಾರಿ ಅಥವಾ ಉಪ ನೋಂದಣಾಧಿಕಾರಿ (ಗ್ರಾಮ ಲೆಕ್ಕಾಧಿಕಾರಿ ಅಥವಾ ವೈದ್ಯಾಧಿಕಾರಿ)"
+      }
+    }
+  },
+  "questions": {
+    "en": {
+      "general": "Before travelling, ask which branch handles your record, what documents to bring, what fee applies, and who needs to attend.",
+      "attendance": "Ask the office whether you can go on your own or someone else needs to be present.",
+      "documents": "Ask the office which original documents or copies you need to bring.",
+      "fees": "Ask the office what fee applies to your request.",
+      "branch": "Ask which branch handles your birth record and confirm the address before travelling.",
+      "phc": "If the record was registered at a government PHC or CHC, confirm the next step with that institution before travelling.",
+      "revenue": "Ask how to apply or get help with an existing application, what to bring, and which service applies to you."
+    },
+    "kn": {
+      "general": "ಹೋಗುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯನ್ನು ಯಾವ ಶಾಖೆ ನೋಡುತ್ತದೆ, ಯಾವ ದಾಖಲೆಗಳು ಬೇಕು, ಶುಲ್ಕ ಎಷ್ಟು ಮತ್ತು ಯಾರು ಹಾಜರಾಗಬೇಕು ಎಂದು ಕೇಳಿ.",
+      "attendance": "ನೀವು ಒಬ್ಬರೇ ಹೋಗಬಹುದೇ ಅಥವಾ ಇನ್ನೊಬ್ಬರು ಹಾಜರಾಗಬೇಕೇ ಎಂದು ಕಚೇರಿಯಲ್ಲಿ ಕೇಳಿ.",
+      "documents": "ಯಾವ ಮೂಲ ದಾಖಲೆಗಳು ಅಥವಾ ಪ್ರತಿಗಳನ್ನು ತರಬೇಕು ಎಂದು ಕಚೇರಿಯಲ್ಲಿ ಕೇಳಿ.",
+      "fees": "ಈ ಕೆಲಸಕ್ಕೆ ಎಷ್ಟು ಶುಲ್ಕ ಎಂದು ಕಚೇರಿಯಲ್ಲಿ ಕೇಳಿ.",
+      "branch": "ನಿಮ್ಮ ದಾಖಲೆಯನ್ನು ಯಾವ ಶಾಖೆ ನೋಡುತ್ತದೆ ಎಂದು ಕೇಳಿ, ಹೋಗುವ ಮೊದಲು ವಿಳಾಸ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+      "phc": "ದಾಖಲೆ ಸರ್ಕಾರಿ ಪ್ರಾಥಮಿಕ ಅಥವಾ ಸಮುದಾಯ ಆರೋಗ್ಯ ಕೇಂದ್ರದಲ್ಲಿ ನೋಂದಣಿಯಾಗಿದ್ದರೆ, ಮುಂದಿನ ಹಂತವನ್ನು ಆ ಕೇಂದ್ರದಲ್ಲೇ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+      "revenue": "ಅರ್ಜಿ ಹೇಗೆ ಸಲ್ಲಿಸಬೇಕು ಅಥವಾ ಸಲ್ಲಿಸಿದ ಅರ್ಜಿಗೆ ಹೇಗೆ ಸಹಾಯ ಪಡೆಯಬೇಕು, ಏನು ತರಬೇಕು ಮತ್ತು ಯಾವ ಸೇವೆ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂದು ಕೇಳಿ."
+    }
+  },
+  "services": {
+    "birth": {
+      "en": "Birth certificate",
+      "kn": "ಜನನ ಪ್ರಮಾಣಪತ್ರ",
+      "source": "https://bengaluruurban.nic.in/en/service/birth-certificate/"
+    },
+    "death": {
+      "en": "Death certificate",
+      "kn": "ಮರಣ ಪ್ರಮಾಣಪತ್ರ",
+      "source": "https://bengaluruurban.nic.in/en/service/death-certificate/"
+    },
+    "income": {
+      "en": "Income certificate",
+      "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+      "source": "https://bengaluruurban.nic.in/en/service/atalji-janasnehi-kendras/"
+    },
+    "caste": {
+      "en": "Caste certificate",
+      "kn": "ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ",
+      "source": "https://bengaluruurban.nic.in/en/service/caste-certificate/"
+    },
+    "residence": {
+      "en": "Residence certificate",
+      "kn": "ವಾಸಸ್ಥಳ ಪ್ರಮಾಣಪತ್ರ",
+      "source": "https://bengaluruurban.nic.in/en/service/atalji-janasnehi-kendras/"
+    },
+    "farming": {
+      "en": "Agricultural family member certificate",
+      "kn": "ಕೃಷಿಕರ ಕುಟುಂಬ ಸದಸ್ಯರ ಪ್ರಮಾಣಪತ್ರ",
+      "source": "https://bengaluruurban.nic.in/en/service/atalji-janasnehi-kendras/"
+    }
+  },
+  "revenueOffice": {
+    "en": "The Nadakacheri serving your hobli",
+    "kn": "ನಿಮ್ಮ ಹೋಬಳಿಯ ನಾಡ ಕಚೇರಿ"
+  }
+}

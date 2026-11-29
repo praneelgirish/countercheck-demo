@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10352f">
+  <title>CounterCheck | Certificate guidance</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="masthead wrap">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">✓</span> CounterCheck</div>
+    <div class="languages" role="group" aria-label="Language" id="languages">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="kn" lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <p class="scope" id="scope"></p>
+      <h1 id="title"></h1>
+      <p class="lede" id="intro"></p>
+    </div>
+    <div class="workspace">
+      <section class="call" aria-labelledby="call-heading">
+        <div class="call-top"><h2 id="call-heading"></h2><span id="status" role="status" data-mode="idle"></span></div>
+        <div class="signal" aria-hidden="true"><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="call-actions">
+          <button id="listen" class="primary" type="button" disabled>Use microphone</button>
+          <button id="start" class="end" type="button" disabled>Start call</button>
+          <button id="end" class="end" type="button" hidden></button>
+        </div>
+        <p id="privacy" class="privacy"></p>
+        <button id="sample" class="sample" type="button" disabled></button>
+      </section>
+      <section class="conversation" aria-labelledby="conversation-heading">
+        <div class="conversation-title"><h2 id="conversation-heading"></h2><button id="replay" class="quiet" type="button" hidden></button></div>
+        <p id="selected-service" class="selected-service" hidden></p>
+        <p id="heard" class="heard" hidden></p>
+        <p id="prompt" class="prompt" tabindex="-1" aria-live="polite" aria-atomic="true"></p>
+        <p id="notice" role="status" hidden></p>
+        <section id="result" class="result" aria-labelledby="result-title" hidden>
+          <h3 id="result-title" tabindex="-1"></h3>
+          <p id="result-request" class="result-request"></p>
+          <p id="office" class="office"></p>
+          <p id="context-note"></p>
+          <p id="verify"></p>
+          <div class="result-footer"><a id="source" target="_blank" rel="noopener noreferrer"></a><button id="copy" class="quiet" type="button"></button></div>
+          <p id="checked" class="checked"></p>
+          <span id="copy-status" role="status"></span>
+        </section>
+        <div id="choices" class="choices"></div>
+        <form id="type-form" class="type-form" autocomplete="off">
+          <label for="input" id="input-label" class="sr-only"></label>
+          <input id="input" type="text" maxlength="220" autocomplete="off" disabled>
+          <button id="send" type="submit" class="secondary" disabled></button>
+        </form>
+        <noscript>Enable JavaScript to use CounterCheck.</noscript>
+      </section>
+    </div>
+    <footer id="footer"></footer>
+  </main>
+</body>
+</html>
